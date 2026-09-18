@@ -1,6 +1,6 @@
 # 💫 About Me
 
-I'm an autistic developer with a love for creating **beautiful, functional, and user-centered digital experiences**.
+I'm an autistic senior softwar engineer with a love for creating **beautiful, functional, and user-centered digital experiences**.
 
 With a background in both frontend and backend development, I enjoy bringing ideas to life through **clean, efficient code, thoughtful architecture, testing, and design**.
 
