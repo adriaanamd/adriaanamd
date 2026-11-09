@@ -2,7 +2,7 @@
 
 I'm an autistic senior softwar engineer with a love for creating **beautiful, functional, and user-centered digital experiences**.
 
-With a background in both frontend and backend development, I enjoy bringing ideas to life through **clean, efficient code, thoughtful architecture, testing, and design**.
+With a background in both frontend and backend development using **Node.js, React, Express.js, PHP, MySQL, PostgreSQL, Deno, Cypress, and Playwright**, I enjoy bringing ideas to life through **clean, efficient code, thoughtful architecture, testing, and design**.
 
 I am also aiming to become an **airline captain**, combining my passion for aviation with my technical skills and my love for flying and travelling. Whether I'm building software or someday flying passengers across the world, my goal is the same: to create a **smooth, pleasant, and memorable experience**.
 
