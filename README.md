@@ -12,12 +12,6 @@ When I'm not coding, I'm usually exploring new technologies, contributing to ope
 
 ---
 
-
-
-> 💗 Building software is cool. Building a future together is better.
-
----
-
 # 🌐 Socials
 
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge\&logo=Facebook\&logoColor=white)](https://facebook.com/future.airline.captain)
