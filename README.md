@@ -91,9 +91,9 @@ When I'm not coding, I'm usually exploring new technologies, contributing to ope
 
 ## GitHub
 
-💻 **https://github.com/Thalanas110**
+💻 **https://github.com/adriaanamd**
 
-[![GitHub](https://img.shields.io/badge/Thalanas110-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/Thalanas110)
+[![GitHub](https://img.shields.io/badge/Thalanas110-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/adriaanamd)
 
 ---
 
